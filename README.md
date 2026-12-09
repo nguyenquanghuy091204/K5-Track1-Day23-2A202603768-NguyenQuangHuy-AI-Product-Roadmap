@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Quang Huy
+- Mã học viên: 2A202603768
+- Lớp: K5 - Track 1
+- Sản phẩm AI: Trợ lý AI hỗ trợ đặt vé xe khách qua Zalo cho Nhà xe Đồng Hành, đọc tin nhắn khách hàng để phân loại ý định, trích xuất 8 trường đặt vé theo lịch chạy cố định và soạn câu phản hồi ngắn để nhân viên tổng đài xác nhận.
 
 | Nhiệm vụ | File |
 |---|---|
