@@ -22,7 +22,7 @@ Ghi số, đơn vị đồng (hoặc đổi tất cả sang cùng một đơn v�
 - Số phút mỗi lần duyệt: 2
 - Chi phí một giờ của người duyệt: 54.000
 - Doanh thu hoặc giá trị mỗi việc: 2.400
-- Nguồn các số trên: Ước lượng của cá nhân cho Nhà xe Đồng Hành (chưa có file CS9): mô hình 120 đ/lượt (~1.000 token tiếng Việt cho `app-v2` và kiểm tra regex/Judge); hạ tầng 250 đ/lượt (Zalo OA, server webhook, lưu log ẩn danh và đồng bộ kho ghế chia trên ~15.000 lượt/tháng); 2 phút mỗi lần duyệt × 54.000 đ/giờ (lương tổng đài viên ~9,5 triệu/tháng ÷ 176 giờ) = 1.800 đ/lần duyệt; giá trị mỗi lượt hội thoại 2.400 đ (giá vé bình quân 300.000 đ × tỷ lệ chốt đơn 40% × 2% phân bổ chi phí vận hành tổng đài).
+- Nguồn các số trên: Ước lượng của cá nhân cho Nhà xe Đồng Hành (chưa có file CS9): mô hình 120 đ/lượt (~1.000 token tiếng Việt cho `app-v2` và kiểm tra regex/Judge); hạ tầng 250 đ/lượt (gói Zalo OA, cloud webhook tính theo lượt, lưu log ẩn danh và đồng bộ kho ghế ước tính ở quy mô vận hành ~15.000 lượt/tháng); 2 phút mỗi lần duyệt × 54.000 đ/giờ (lương tổng đài viên ~9,5 triệu/tháng ÷ 176 giờ) = 1.800 đ/lần duyệt; giá trị mỗi lượt hội thoại 2.400 đ (giá vé bình quân 300.000 đ × tỷ lệ chốt đơn 40% × 2% phân bổ chi phí vận hành tổng đài).
 
 ## C · Chi phí mỗi việc và biên lợi nhuận theo mức
 
